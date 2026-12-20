@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Jika menggunakan repositori ini, silakan sitasi sebagai berikut."
+type: report
+title: "Portofolio Analisis Insiden Kebocoran Data 91 Juta Akun Tokopedia (2020): Investigasi Berbasis Bukti, Tanggung Jawab Hukum, dan Kepatuhan Keamanan Informasi"
+authors:
+  - family-names: Pramudita
+    given-names: Rendi Yulio
+    affiliation: "Program Studi Informatika, Universitas Pembangunan Jaya"
+  - family-names: Prasetya
+    given-names: Fadil Muhamad
+    affiliation: "Program Studi Informatika, Universitas Pembangunan Jaya"
+version: "1.0.0"
+date-released: 2026-12-20
+license: CC-BY-NC-4.0
+keywords:
+  - Tokopedia
+  - kebocoran data
+  - perlindungan data pribadi
+  - UU PDP
+  - UU ITE
+  - ISO/IEC 27001
+  - NIST CSF 2.0
+  - keamanan informasi
+  - INF517
+abstract: >-
+  Portofolio ini menganalisis insiden kebocoran data 91 juta akun pengguna
+  Tokopedia (2020) melalui register bukti, analisis hukum temporal, asesmen
+  kesenjangan ISO/IEC 27001:2022 dan NIST CSF 2.0, register risiko, serta
+  rencana tindakan korektif dan preventif. Versi publik ini telah meredaksi
+  data pribadi pada gambar sampel data.
