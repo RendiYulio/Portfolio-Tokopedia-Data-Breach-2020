@@ -6,7 +6,7 @@
 **Fadil Muhamad Prasetya** · NIM 2023071068
 
 Program Studi Informatika · Fakultas Teknologi dan Desain · Universitas Pembangunan Jaya  
-INF517 Cybersecurity Law and Policy · Tahun Akademik 2025/2026 · Versi 1.0 (2026)
+INF517 Cybersecurity Law and Policy
 
 ---
 
